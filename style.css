@@ -1,0 +1,148 @@
+body {
+    padding: 5px;
+    font-family: Arial, sans-serif;
+}
+
+.form-title {
+    margin-right: 30%;
+    text-align: center;
+}
+
+.form-container {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}
+
+.search-box {
+    padding: 5px;
+    width: 49%;
+}
+
+.form-container1 {
+    display: flex;
+    align-items: center;
+    gap: 53px;
+}
+
+.search-box1 {
+    padding: 5px;
+    width: 42%;
+}
+
+.form-container2 {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+
+.form-container3 {
+    display: flex;
+    align-items: center;
+    gap: 66px;
+}
+
+.search-box2 {
+    padding: 5px;
+    width: 10%;
+}
+.search-box3 {
+    padding: 5px;
+    width: 15%;
+}
+
+.form-container4 {
+    display: flex;
+    align-items: center;
+    gap: 79px;
+}
+
+.mobile-no {
+    border: 1px solid black;
+    padding: 3px 2px;
+}
+
+.search-box4 {
+    padding: 5px;
+    width: 70%;
+}
+
+.form-container5 {
+    display: flex;
+    align-items: center;
+    gap: 94px;
+}
+
+.form-container6 {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+
+.form-container7 {
+    display: flex;
+    align-items: center;
+    gap: 90px;
+}
+
+.form-container8 {
+    display: flex;
+    align-items: center;
+    gap: 61px;
+}
+
+.form-container9 {
+    display: flex;
+    align-items: center;
+    gap: 96px;
+}
+
+.select-course {
+    padding: 5px;
+    width: 50%;
+}
+
+.form-container10 {
+    display: flex;
+    align-items: center;
+    gap: 46px;
+}
+
+.form-container11 {
+    display: flex;
+    align-items: center;
+    gap: 118px;
+}
+
+.form-container12 {
+    display: flex;
+    align-items: center;
+    gap: 87px;
+}
+
+.search-box12 {
+    padding: 5px;
+    width: 49%;
+    height: 45px;
+}   
+
+.submit-btn {
+    display: inline-block;
+    margin: 30px 200px 30px 0px;
+    padding: 8px 20px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.submit-container {
+    display: flex;
+    justify-content: center;
+}
+
+form {
+    width: 70%; /* to give some extra space before and after the form elements */
+    margin: auto;
+    padding-bottom: 100px; /* gave some bottom space below submit button */
+}
+    
